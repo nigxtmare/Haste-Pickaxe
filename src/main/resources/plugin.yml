@@ -1,0 +1,14 @@
+name: HastePickaxe
+version: 1.0.0
+main: com.nigxtmare.hastepickaxe.HastePickaxe
+api-version: '1.21'
+description: A pickaxe that grants Haste II only while held in the main hand and mining.
+commands:
+  hastepickaxe:
+    description: Give yourself or another player the Haste Pickaxe.
+    usage: /hastepickaxe [player]
+    aliases: [hpick]
+permissions:
+  hastepickaxe.give:
+    description: Allows giving out the Haste Pickaxe.
+    default: op
